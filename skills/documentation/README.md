@@ -1,4 +1,4 @@
-# Documentation
+# documentation
 
 This skill guides your AI agent in writing documentation following industry-leading practices and approaches. This skill includes 4 types of documentation:
 
