@@ -1,6 +1,6 @@
 ---
 name: "spec"
-description: "Create a technical specification from a feature idea or requirement. Always applies project React rules first, interviews the user if vague, refines if partial, then produces a structured spec via spec-driven-development. Saves output to docs/specs/."
+description: "Create a technical specification from a feature idea or requirement. Interviews the user if vague, refines if partial, then produces a structured spec via spec-driven-development. Saves output to docs/specs/."
 argument-hint: "Describe the feature or requirement to spec out"
 agent: "Tech Writer"
 ---

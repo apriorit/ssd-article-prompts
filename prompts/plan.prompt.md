@@ -61,7 +61,7 @@ Each task uses this structure:
 
 **Files likely touched:**
 
-- `apps/decs-ui/src/...`
+- `**/src/...`
 
 **Estimated scope:** [Small: 1-2 files | Medium: 3-5 files | Large: 5+ files]
 ```
