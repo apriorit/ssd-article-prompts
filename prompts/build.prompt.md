@@ -11,18 +11,18 @@ agent: "agent"
 - [Clean Code](https://www.skills.sh/grndlvl/software-patterns/clean-code)
 - [Incremental Implementation](https://skills.addy.ie/skills/incremental-implementation/)
 - [Test Driven Development](https://skills.addy.ie/skills/test-driven-development/)
-- [Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance)
 
-Follow the caveman communication skill exactly as defined in [SKILL.md](../../.agents/skills/caveman/SKILL.md). All responses must be terse, drop filler, use fragments. Active for every response in this session.
+Load each required skill from the repository's `.agents/skills/<skill>/SKILL.md` path before proceeding. If any required skill cannot be loaded, stop and report the missing path; do not continue with a degraded workflow.
 
-Load and follow [SKILL.md](../../.agents/skills/using-agent-skills/SKILL.md) first to choose relevant skills for task.
+Follow the caveman communication skill exactly as defined in [SKILL.md](../.agents/skills/caveman/SKILL.md). Use caveman style for prose responses only: terse, no filler, fragments. Code, test output, build output, and error messages are exempt.
+
+Load and follow [SKILL.md](../.agents/skills/using-agent-skills/SKILL.md) first to choose relevant skills for task.
 
 Required skills for this prompt:
 
-- [SKILL.md](../../.agents/skills/clean-code/SKILL.md)
-- [SKILL.md](../../.agents/skills/incremental-implementation/SKILL.md)
-- [SKILL.md](../../.agents/skills/test-driven-development/SKILL.md)
-- [SKILL.md](../../.agents/skills/modern-web-guidance/SKILL.md)
+- [SKILL.md](../.agents/skills/clean-code/SKILL.md)
+- [SKILL.md](../.agents/skills/incremental-implementation/SKILL.md)
+- [SKILL.md](../.agents/skills/test-driven-development/SKILL.md)
 
 Execution flow:
 

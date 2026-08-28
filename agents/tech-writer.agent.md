@@ -62,9 +62,3 @@ Only the final document itself must NOT use caveman mode. Use clear, standard te
 - Save the final reviewed document to the correct folder.
 - Keep outputs structured, explicit, and reviewable.
 - Surface assumptions clearly before finalizing when requirements are incomplete.
-
-## Model Selection
-
-**Do NOT use GPT-5 mini, GPT-5.4 mini, or any other "mini" OpenAI variant** unless the user has explicitly requested one of those models by name or selected it via the model picker.
-
-If Copilot is in Auto mode and classifies the task as simple, prefer **Claude Haiku** or **Gemini Flash** over any OpenAI mini model.

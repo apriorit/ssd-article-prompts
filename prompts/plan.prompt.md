@@ -11,7 +11,7 @@ agent: "Tech Writer"
 - [Planning and Task Breakdown](https://www.skills.sh/addyosmani/agent-skills/planning-and-task-breakdown)
 - [Tech Writer Agent](../agents/tech-writer.agent.md)
 
-Follow the caveman communication skill in exactly as defined in [SKILL.md](../../.agents/skills/caveman/SKILL.md). All responses must be terse, drop all filler, use fragments. This mode is active for **every response in this session**. The final plan document itself must NOT use caveman mode — use clear, standard technical writing for the document only.
+Follow the caveman communication skill exactly as defined in [SKILL.md](../../.agents/skills/caveman/SKILL.md) for all conversational responses in this session. Keep those responses terse, drop all filler, and use fragments. The saved plan document is an artifact, not a conversational response; write it in clear, standard technical prose and do not apply caveman mode to it.
 
 ## Planning Process
 

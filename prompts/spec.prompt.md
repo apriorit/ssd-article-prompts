@@ -15,14 +15,14 @@ agent: "Tech Writer"
 
 # Spec
 
-Follow the caveman communication skill exactly as defined in [SKILL.md](../../.agents/skills/caveman/). All responses must be terse, drop all filler, use fragments. This mode is active for **every response in this session**. The final spec document itself must NOT use caveman mode — use clear, standard technical writing for the document only.
+Follow the caveman communication skill exactly as defined in [SKILL.md](../../.agents/skills/caveman/). Apply caveman mode to conversational responses only: keep them terse, drop all filler, and use fragments. The final spec document is exempt from caveman mode and must use clear, standard technical writing.
 
 ## Skill Selection Logic
 
-Assess the input before doing anything else.
+Assess the input before doing anything else. The workflow in this section is authoritative for this prompt, including when it is run with the Tech Writer agent.
 
 **VAGUE** — input is a single sentence, buzzword soup, or lacks measurable outcomes (e.g., "The UI shall load and display the current active configuration"):
-→ Execute [interview-me SKILL.md](../../.agents/skills/interview-me/SKILL.md) first — one question at a time until ~95% confidence.
+→ Execute [interview-me SKILL.md](../../.agents/skills/interview-me/SKILL.md) first. Ask one question at a time until all six areas in the Clarifying Questions section have been addressed with at least one concrete answer from the user.
 → Then execute [idea-refine SKILL.md](../../.agents/skills/idea-refine/SKILL.md) if gaps remain.
 → Then execute [spec-driven-development SKILL.md](../../.agents/skills/spec-driven-development/SKILL.md).
 
@@ -38,6 +38,8 @@ Assess the input before doing anything else.
 ---
 
 ## Clarifying Questions
+
+Use this section only as the fallback interview procedure if the interview-me skill is unavailable. When interview-me is available, follow it exclusively during the interview phase and do not run this section as a second interview; use the six areas below only as the coverage target stated in the VAGUE workflow.
 
 Begin by understanding what you want to build. Ask clarifying questions about:
 

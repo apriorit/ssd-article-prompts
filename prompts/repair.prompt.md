@@ -12,7 +12,7 @@ agent: "agent"
 
 # Repair
 
-Follow communication mode in [SKILL.md](../skills/caveman/SKILL.md) for every response. -
+Follow communication mode in [SKILL.md](../.agents/skills/caveman/SKILL.md) for every response. -
 
 Before any diagnosis or fix, load and follow these skills in order:
 
@@ -35,11 +35,19 @@ Use available context from:
 - Relevant files and recent diffs
 - Browser/runtime evidence when issue is UI/client-side
 
-If critical context missing, ask minimal targeted questions, then continue.
+If any of the following are missing and cannot be inferred — error message, reproduction steps, or affected file paths — ask for them before proceeding. Do not ask for anything else.
 
 ## Execution Contract
 
 Follow this process exactly.
+
+First, classify the task:
+
+- If `$input` describes new functionality with no existing code, use TDD.
+- If `$input` describes a bug in working code, use Prove-It.
+- If `$input` describes a failing test where the code behavior is correct, use the test-fix workflow.
+
+State your classification before proceeding. If the input could fit more than one category, use this precedence: test-fix workflow only when the code behavior is confirmed correct; otherwise use Prove-It for existing code, and TDD only for new functionality with no existing code.
 
 ### For new features (TDD)
 
@@ -57,9 +65,9 @@ Follow this process exactly.
 
 ### For unit/integration/e2e test fixes
 
-1. Fix tests, not business logic.
-2. If root cause appears in business logic, STOP and ask user permission before changing logic.
-3. Do not modify business logic for test-fix task without explicit user approval.
+1. Fix the tests; do not modify business logic in this workflow by default.
+2. If the root cause appears to be in business logic, STOP and ask the user for explicit permission before changing it.
+3. Do not modify business logic for a test-fix task without that explicit approval.
 
 ## Browser Bug Requirements
 
