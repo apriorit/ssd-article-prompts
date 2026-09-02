@@ -8,15 +8,16 @@ agent: "agent"
 **Install required skills before using this prompt (REMOVE THIS SECTION AFTER):**
 
 - [Caveman](https://www.skills.sh/juliusbrussee/caveman/caveman)
-- [Browser Testing with DevTools](https://www.skills.sh/addyosmani/agent-skills/browser-testing-with-devtools/browser-testing-with-devtools)
+- [Browser Testing with DevTools](https://github.com/ole-techwood/Skills/blob/main/skills/browser-testing-with-devtools/SKILL.md)
+- [Debugging and Error Recovery](https://www.skills.sh/addyosmani/agent-skills/debugging-and-error-recovery)
 
 # Repair
 
-Follow communication mode in [SKILL.md](../.agents/skills/caveman/SKILL.md) for every response. -
+Follow communication mode in [SKILL.md](../../.agents/skills/caveman/SKILL.md) for every response.
 
 Before any diagnosis or fix, load and follow these skills in order:
 
-1. [SKILL.md](../skills/browser-testing-with-devtools/SKILL.md)
+1. [SKILL.md](../../.agents/skills/browser-testing-with-devtools/SKILL.md)
 2. [SKILL.md](../../.agents/skills/debugging-and-error-recovery/SKILL.md)
 
 Use this prompt for:
