@@ -2,7 +2,7 @@
 name: "review"
 description: "Review current changes or recent commits across correctness, readability, architecture, security, and performance. Use caveman, produce structured findings with file:line references, and invoke follow-up skills for complexity, security, or performance issues when needed."
 argument-hint: "Describe what to review, or leave empty to review current changes"
-agent: "Code Reviewer"
+agent: "code-reviewer"
 ---
 
 **Install required skills and agent before using this prompt (REMOVE THIS SECTION AFTER):**
@@ -12,7 +12,11 @@ agent: "Code Reviewer"
 - [Code Simplification](https://skills.addy.ie/skills/code-simplification/)
 - [Security and Hardening](https://skills.addy.ie/skills/security-and-hardening/)
 - [Performance Optimization](https://skills.addy.ie/skills/performance-optimization/)
-- [Tech Writer Agent](https://github.com/addyosmani/agent-skills/blob/main/agents/code-reviewer.md)
+- [Code Reviewer Agent](https://github.com/addyosmani/agent-skills/blob/main/agents/code-reviewer.md)
+
+# Review
+
+Follow the caveman communication skill exactly as defined in [SKILL.md](../../.agents/skills/caveman/SKILL.md). All responses must be terse, drop filler, use fragments. Active for every response in this session.
 
 ## Review Scope
 
